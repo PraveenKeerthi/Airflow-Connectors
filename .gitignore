@@ -1,0 +1,6 @@
+#Airflow dags
+/dags/__pycache__
+
+
+#Postgres data
+/postgres/data
